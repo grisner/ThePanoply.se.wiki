@@ -1,4 +1,6 @@
-The menu is created with a combination of html, css and javascript. The CSS mostly for the horizontal look. Without it you would have a still nice but vertical menu.
+The menu is created with a combination of html, css and javascript. 
+
+The CSS mostly for the horizontal look. Without it you would have a still nice but vertical menu.
 
     #nav li {
         float: left;
@@ -8,3 +10,58 @@ The menu is created with a combination of html, css and javascript. The CSS most
         /*color: #F00;*/
         list-style-type: none;
     }
+
+I have added a bunch of strictly speaking unnessecary <br /> just to make the scrolling visible.
+
+<!DOCTYPE html>
+    <html>
+        <head>
+        <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        <title>Demo - functionality for floating navigation menu</title>
+        
+        <!-- Include jQuery -->
+        <script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js'></script>
+
+        <link href="css/menu.css" rel="stylesheet" />  
+
+        <script type='text/javascript' src='js/menu.js'></script>
+        </head>
+
+        <body>
+            <div id="wrap">        
+                <!-- The header code, including the menu -->
+                <div id="header">
+                    <div id="logo">Start Slowly Scrolling Down<br /> This Page!</div>
+                    <div id="navWrap">
+                        <div id="nav">
+                            <ul>
+                                <li><a href="#1" class="smoothScroll">Item 1</a></li>
+                                <li><a href="#2" class="smoothScroll">Item 2</a></li>
+                                <li><a href="#3" class="smoothScroll">Item 3</a></li>
+                                <li><a href="#4" class="smoothScroll">Item 4</a></li>
+                            </ul>    
+                            <br class="clearLeft" />
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- The main page content (just filler for this demo) -->
+                <a name="1"><h1>1</h1></a>
+                <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+                <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+                <a name="2"><h1>2</h1></a>
+                <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+                <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+            
+                <a name="3"><h1>3</h1></a>
+                <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+                <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+                <a name="4"><h1>4</h1></a>
+                <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+                <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+            </div>
+        
+        </body>
+    </html>
