@@ -1,3 +1,5 @@
+
+
 The menu is created with a combination of html, css and javascript. 
 
 * The CSS mostly for the horizontal look. Without it you would have a still nice but vertical menu.
@@ -6,3 +8,6 @@ The menu is created with a combination of html, css and javascript.
 * * <a href="https://github.com/grisner/ThePanoply.se/blob/master/menu.html">menu.html</a>
 * I tried to pretty-print the menu.js, but there could still be potiential to optimize it for viewing.
 * * <a href="https://github.com/grisner/ThePanoply.se/blob/master/js/menu.js">menu.js</a>
+
+The menu code is learned from the following great guide:
+<a href="http://www.dwuser.com/education/content/creating-a-floating-navigation-menu/">http://www.dwuser.com/education/content/creating-a-floating-navigation-menu/</a>
