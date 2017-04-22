@@ -1,3 +1,3 @@
-Welcome to the ThePanoply.se wiki!
+Welcome to The Old Panoply Wiki.
 
-This wiki will try to document the various features of the HTML, CSS and JavaScript of ThePanoply.se
+This site is no longer in use, for current info, check <a href="https://github.com/ThePanoply/ThePanoply.github.io/wiki">The new Wiki</a>
